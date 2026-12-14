@@ -1,1 +1,7 @@
+make qemu
+ctrl + x : a
+ls
+pwd
+cd depo/cd ..
+
 
