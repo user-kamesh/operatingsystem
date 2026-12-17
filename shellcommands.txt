@@ -1,1 +1,18 @@
+shell commands:
+
+mkdir //creating documentory
+cd //change directory
+
+//creating shell file
+filename.sh  ex: script.sh
+
+// declaraing the type
+#!/bin/sh (or) #!/bin/bash 
+//sh->basic bash->advanced
+//giving permission
+chmod u+x filename 
+./filename
+
+
+
 
