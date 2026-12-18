@@ -12,6 +12,8 @@ filename.sh  ex: script.sh
 //giving permission
 chmod u+x filename 
 ./filename
+files should be in the form of script
+file.sh
 
 
 
