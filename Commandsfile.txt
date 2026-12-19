@@ -1,5 +1,5 @@
 make qemu
-ctrl + x : a
+ctrl + x : a//cancelling the qemu
 ls
 pwd
 cd depo/cd ..
