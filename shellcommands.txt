@@ -1,7 +1,7 @@
 shell commands:
 
 mkdir //creating documentory
-cd //change directory
+cd filename//changing directory
 
 //creating shell file
 filename.sh  ex: script.sh
