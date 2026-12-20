@@ -18,6 +18,10 @@ chmod u+x filename
 files should be in the form of script
 file.sh
 
+kernal: unname -r
+
+hostname: hostname
+
 
 
 
